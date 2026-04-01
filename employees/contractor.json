@@ -1,0 +1,28 @@
+{
+  "first_name": "Marcus",
+  "last_name": "Rivera",
+  "middle_initial": null,
+  "ssn_last4": "7712",
+  "date_of_birth": "1985-11-22",
+  "email": "marcus@riveraconsulting.com",
+  "phone": "2125550198",
+  "address": {
+    "street": "88 Franklin St, Suite 400",
+    "city": "New York",
+    "state": "NY",
+    "zip_code": "10013"
+  },
+  "employment_type": "contractor",
+  "department": "Product Design",
+  "job_title": "UX Design Consultant",
+  "start_date": "2026-05-01",
+  "salary": 125.00,
+  "manager_name": "Lisa Tran",
+  "emergency_contact": {
+    "name": "Ana Rivera",
+    "relationship": "Sister",
+    "phone": "2125550345"
+  },
+  "business_name": "Rivera Consulting LLC",
+  "ein": "83-1234567"
+}

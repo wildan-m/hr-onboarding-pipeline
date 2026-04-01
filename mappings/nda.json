@@ -1,0 +1,97 @@
+{
+  "document_type": "nda",
+  "display_name": "Non-Disclosure Agreement",
+  "page_size": [612, 792],
+  "fields": [
+    {
+      "field_name": "effective_date",
+      "label": "Effective Date",
+      "x": 50,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "full_name",
+      "label": "Recipient Name (Employee/Contractor)",
+      "x": 50,
+      "y": 620,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "job_title",
+      "label": "Title / Role",
+      "x": 50,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 250
+    },
+    {
+      "field_name": "department",
+      "label": "Department",
+      "x": 350,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "employment_type",
+      "label": "Employment Classification",
+      "x": 50,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "address.full",
+      "label": "Recipient Address",
+      "x": 50,
+      "y": 500,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 400
+    },
+    {
+      "field_name": "email",
+      "label": "Recipient Email",
+      "x": 50,
+      "y": 460,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 250
+    },
+    {
+      "field_name": "manager_name",
+      "label": "Supervising Manager",
+      "x": 350,
+      "y": 460,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "employer_name",
+      "label": "Disclosing Party (Company)",
+      "x": 50,
+      "y": 380,
+      "font_size": 11,
+      "font": "Helvetica-Bold",
+      "max_width": 250
+    },
+    {
+      "field_name": "start_date",
+      "label": "Agreement Start Date",
+      "x": 350,
+      "y": 380,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    }
+  ]
+}

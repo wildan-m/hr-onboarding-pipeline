@@ -1,0 +1,124 @@
+{
+  "document_type": "w4",
+  "display_name": "IRS Form W-4 \u2014 Employee\u2019s Withholding Certificate",
+  "page_size": [612, 792],
+  "fields": [
+    {
+      "field_name": "full_name",
+      "label": "1(a) First name and middle initial / Last name",
+      "x": 50,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "address.street",
+      "label": "1(b) Address",
+      "x": 50,
+      "y": 620,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "address.city",
+      "label": "1(b) City",
+      "x": 50,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "address.state",
+      "label": "1(b) State",
+      "x": 220,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 40
+    },
+    {
+      "field_name": "address.zip_code",
+      "label": "1(b) ZIP Code",
+      "x": 280,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 80
+    },
+    {
+      "field_name": "ssn_last4",
+      "label": "1(c) SSN (last 4)",
+      "x": 430,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 80
+    },
+    {
+      "field_name": "filing_status",
+      "label": "1(c) Filing Status",
+      "x": 430,
+      "y": 620,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 160
+    },
+    {
+      "field_name": "withholding_allowances",
+      "label": "Step 3: Allowances",
+      "x": 430,
+      "y": 500,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 60
+    },
+    {
+      "field_name": "email",
+      "label": "Employee Email",
+      "x": 50,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 250
+    },
+    {
+      "field_name": "department",
+      "label": "Department",
+      "x": 50,
+      "y": 500,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "start_date",
+      "label": "First date of employment",
+      "x": 50,
+      "y": 460,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "employer_name",
+      "label": "Employer\u2019s name",
+      "x": 50,
+      "y": 380,
+      "font_size": 11,
+      "font": "Helvetica-Bold",
+      "max_width": 250
+    },
+    {
+      "field_name": "employer_ein",
+      "label": "Employer EIN",
+      "x": 350,
+      "y": 380,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 150
+    }
+  ]
+}

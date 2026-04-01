@@ -1,0 +1,124 @@
+{
+  "document_type": "i9",
+  "display_name": "USCIS Form I-9 \u2014 Employment Eligibility Verification",
+  "page_size": [612, 792],
+  "fields": [
+    {
+      "field_name": "last_name",
+      "label": "Last Name (Family Name)",
+      "x": 50,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 180
+    },
+    {
+      "field_name": "first_name",
+      "label": "First Name (Given Name)",
+      "x": 250,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "middle_initial",
+      "label": "Middle Initial",
+      "x": 420,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 30
+    },
+    {
+      "field_name": "address.street",
+      "label": "Address (Street Number and Name)",
+      "x": 50,
+      "y": 620,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "address.city",
+      "label": "City or Town",
+      "x": 50,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "address.state",
+      "label": "State",
+      "x": 220,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 40
+    },
+    {
+      "field_name": "address.zip_code",
+      "label": "ZIP Code",
+      "x": 280,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 80
+    },
+    {
+      "field_name": "date_of_birth",
+      "label": "Date of Birth (mm/dd/yyyy)",
+      "x": 400,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "ssn_last4",
+      "label": "U.S. Social Security Number (last 4)",
+      "x": 470,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 80
+    },
+    {
+      "field_name": "email",
+      "label": "Employee Email Address",
+      "x": 50,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 250
+    },
+    {
+      "field_name": "phone",
+      "label": "Employee Telephone Number",
+      "x": 350,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "start_date",
+      "label": "Date Employment Begins",
+      "x": 50,
+      "y": 460,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "employer_name",
+      "label": "Employer Name",
+      "x": 50,
+      "y": 380,
+      "font_size": 11,
+      "font": "Helvetica-Bold",
+      "max_width": 250
+    }
+  ]
+}

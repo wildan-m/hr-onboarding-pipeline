@@ -1,0 +1,88 @@
+{
+  "document_type": "w9",
+  "display_name": "IRS Form W-9 \u2014 Request for Taxpayer Identification Number",
+  "page_size": [612, 792],
+  "fields": [
+    {
+      "field_name": "full_name",
+      "label": "1. Name (as shown on your income tax return)",
+      "x": 50,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 350
+    },
+    {
+      "field_name": "business_name",
+      "label": "2. Business name / disregarded entity name",
+      "x": 50,
+      "y": 620,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 350
+    },
+    {
+      "field_name": "address.street",
+      "label": "5. Address (number, street, apt/suite)",
+      "x": 50,
+      "y": 540,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 350
+    },
+    {
+      "field_name": "address.city",
+      "label": "6. City",
+      "x": 50,
+      "y": 500,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "address.state",
+      "label": "State",
+      "x": 220,
+      "y": 500,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 40
+    },
+    {
+      "field_name": "address.zip_code",
+      "label": "ZIP Code",
+      "x": 280,
+      "y": 500,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 80
+    },
+    {
+      "field_name": "ssn_last4",
+      "label": "Part I: TIN / SSN (last 4)",
+      "x": 430,
+      "y": 440,
+      "font_size": 12,
+      "font": "Helvetica-Bold",
+      "max_width": 80
+    },
+    {
+      "field_name": "ein",
+      "label": "Employer Identification Number (EIN)",
+      "x": 430,
+      "y": 400,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "email",
+      "label": "Requester Email",
+      "x": 50,
+      "y": 440,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 250
+    }
+  ]
+}

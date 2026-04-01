@@ -1,0 +1,33 @@
+{
+  "first_name": "Sarah",
+  "last_name": "Chen",
+  "middle_initial": "M",
+  "ssn_last4": "4829",
+  "date_of_birth": "1992-03-15",
+  "email": "sarah.chen@email.com",
+  "phone": "4155551234",
+  "address": {
+    "street": "742 Evergreen Terrace, Apt 3B",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip_code": "94110"
+  },
+  "employment_type": "full_time",
+  "department": "Engineering",
+  "job_title": "Senior Software Engineer",
+  "start_date": "2026-04-14",
+  "salary": 165000.00,
+  "manager_name": "David Park",
+  "filing_status": "single",
+  "withholding_allowances": 1,
+  "emergency_contact": {
+    "name": "James Chen",
+    "relationship": "Spouse",
+    "phone": "4155559876"
+  },
+  "bank_info": {
+    "routing_number": "121000358",
+    "account_number": "9876543210",
+    "account_type": "checking"
+  }
+}

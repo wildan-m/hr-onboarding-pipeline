@@ -1,0 +1,88 @@
+{
+  "document_type": "emergency_contact",
+  "display_name": "Emergency Contact Information Form",
+  "page_size": [612, 792],
+  "fields": [
+    {
+      "field_name": "full_name",
+      "label": "Employee Name",
+      "x": 50,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "department",
+      "label": "Department",
+      "x": 400,
+      "y": 660,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 160
+    },
+    {
+      "field_name": "job_title",
+      "label": "Job Title",
+      "x": 50,
+      "y": 620,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "phone",
+      "label": "Employee Phone",
+      "x": 300,
+      "y": 620,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "email",
+      "label": "Employee Email",
+      "x": 50,
+      "y": 580,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 250
+    },
+    {
+      "field_name": "address.full",
+      "label": "Employee Home Address",
+      "x": 50,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 400
+    },
+    {
+      "field_name": "emergency_contact.name",
+      "label": "Emergency Contact: Full Name",
+      "x": 50,
+      "y": 460,
+      "font_size": 12,
+      "font": "Helvetica-Bold",
+      "max_width": 250
+    },
+    {
+      "field_name": "emergency_contact.relationship",
+      "label": "Relationship to Employee",
+      "x": 350,
+      "y": 460,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "emergency_contact.phone",
+      "label": "Emergency Contact: Phone Number",
+      "x": 50,
+      "y": 420,
+      "font_size": 12,
+      "font": "Helvetica",
+      "max_width": 200
+    }
+  ]
+}

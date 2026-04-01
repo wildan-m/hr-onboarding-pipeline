@@ -1,0 +1,106 @@
+{
+  "document_type": "intern_agreement",
+  "display_name": "Internship Agreement",
+  "page_size": [612, 792],
+  "fields": [
+    {
+      "field_name": "effective_date",
+      "label": "Agreement Date",
+      "x": 50,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "full_name",
+      "label": "Intern Name",
+      "x": 50,
+      "y": 620,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "address.full",
+      "label": "Intern Address",
+      "x": 50,
+      "y": 580,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 400
+    },
+    {
+      "field_name": "email",
+      "label": "Intern Email",
+      "x": 50,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 250
+    },
+    {
+      "field_name": "phone",
+      "label": "Intern Phone",
+      "x": 350,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "department",
+      "label": "Department / Team",
+      "x": 50,
+      "y": 500,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "job_title",
+      "label": "Internship Role",
+      "x": 300,
+      "y": 500,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "start_date",
+      "label": "Program Start Date",
+      "x": 50,
+      "y": 460,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "salary",
+      "label": "Stipend Amount",
+      "x": 250,
+      "y": 460,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "manager_name",
+      "label": "Supervising Manager",
+      "x": 50,
+      "y": 420,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "employer_name",
+      "label": "Host Organization",
+      "x": 50,
+      "y": 380,
+      "font_size": 11,
+      "font": "Helvetica-Bold",
+      "max_width": 250
+    }
+  ]
+}

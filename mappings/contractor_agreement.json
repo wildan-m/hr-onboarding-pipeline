@@ -1,0 +1,115 @@
+{
+  "document_type": "contractor_agreement",
+  "display_name": "Independent Contractor Agreement",
+  "page_size": [612, 792],
+  "fields": [
+    {
+      "field_name": "effective_date",
+      "label": "Agreement Date",
+      "x": 50,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "full_name",
+      "label": "Contractor Name",
+      "x": 50,
+      "y": 620,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "business_name",
+      "label": "Business Entity Name (if applicable)",
+      "x": 50,
+      "y": 580,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "address.full",
+      "label": "Contractor Address",
+      "x": 50,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 400
+    },
+    {
+      "field_name": "email",
+      "label": "Contractor Email",
+      "x": 50,
+      "y": 500,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 250
+    },
+    {
+      "field_name": "phone",
+      "label": "Contractor Phone",
+      "x": 350,
+      "y": 500,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "job_title",
+      "label": "Scope of Services / Role",
+      "x": 50,
+      "y": 460,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "department",
+      "label": "Engaging Department",
+      "x": 400,
+      "y": 460,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 160
+    },
+    {
+      "field_name": "salary",
+      "label": "Compensation Rate",
+      "x": 50,
+      "y": 420,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "start_date",
+      "label": "Engagement Start Date",
+      "x": 250,
+      "y": 420,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "manager_name",
+      "label": "Company Contact / Project Lead",
+      "x": 50,
+      "y": 380,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "employer_name",
+      "label": "Company (Client)",
+      "x": 50,
+      "y": 340,
+      "font_size": 11,
+      "font": "Helvetica-Bold",
+      "max_width": 250
+    }
+  ]
+}

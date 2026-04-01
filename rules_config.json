@@ -1,0 +1,88 @@
+{
+  "rules": [
+    {
+      "document_type": "w4",
+      "display_name": "IRS Form W-4 (Employee Withholding)",
+      "mapping_file": "mappings/w4.json",
+      "applies_to": ["full_time", "part_time"],
+      "condition": null,
+      "reason": "Federal tax withholding required for all {employment_type} employees",
+      "priority": 10
+    },
+    {
+      "document_type": "w9",
+      "display_name": "IRS Form W-9 (Taxpayer Identification)",
+      "mapping_file": "mappings/w9.json",
+      "applies_to": ["contractor"],
+      "condition": null,
+      "reason": "IRS requires W-9 for all independent contractor engagements",
+      "priority": 10
+    },
+    {
+      "document_type": "i9",
+      "display_name": "USCIS Form I-9 (Employment Eligibility)",
+      "mapping_file": "mappings/i9.json",
+      "applies_to": ["full_time", "part_time", "intern"],
+      "condition": null,
+      "reason": "Federal law requires I-9 verification for all {employment_type} hires",
+      "priority": 15
+    },
+    {
+      "document_type": "nda",
+      "display_name": "Non-Disclosure Agreement",
+      "mapping_file": "mappings/nda.json",
+      "applies_to": ["all"],
+      "condition": null,
+      "reason": "Company policy requires NDA for all personnel regardless of employment type",
+      "priority": 20
+    },
+    {
+      "document_type": "benefits_enrollment",
+      "display_name": "Benefits Enrollment Form",
+      "mapping_file": "mappings/benefits_enrollment.json",
+      "applies_to": ["full_time"],
+      "condition": null,
+      "reason": "Full-time employees are eligible for health, dental, vision, and 401(k) benefits",
+      "priority": 30
+    },
+    {
+      "document_type": "direct_deposit",
+      "display_name": "Direct Deposit Authorization",
+      "mapping_file": "mappings/direct_deposit.json",
+      "applies_to": ["full_time", "part_time"],
+      "condition": {
+        "operator": "field_not_null",
+        "field": "bank_info"
+      },
+      "reason": "Direct deposit authorization required when banking info is provided",
+      "priority": 35
+    },
+    {
+      "document_type": "contractor_agreement",
+      "display_name": "Independent Contractor Agreement",
+      "mapping_file": "mappings/contractor_agreement.json",
+      "applies_to": ["contractor"],
+      "condition": null,
+      "reason": "Defines scope, compensation, and IP ownership for contractor engagement",
+      "priority": 25
+    },
+    {
+      "document_type": "intern_agreement",
+      "display_name": "Internship Agreement",
+      "mapping_file": "mappings/intern_agreement.json",
+      "applies_to": ["intern"],
+      "condition": null,
+      "reason": "Defines program duration, learning objectives, and stipend for interns",
+      "priority": 25
+    },
+    {
+      "document_type": "emergency_contact",
+      "display_name": "Emergency Contact Form",
+      "mapping_file": "mappings/emergency_contact.json",
+      "applies_to": ["full_time", "part_time", "intern"],
+      "condition": null,
+      "reason": "HR requires emergency contact information on file for all on-site personnel",
+      "priority": 40
+    }
+  ]
+}

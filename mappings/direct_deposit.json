@@ -1,0 +1,88 @@
+{
+  "document_type": "direct_deposit",
+  "display_name": "Direct Deposit Authorization",
+  "page_size": [612, 792],
+  "fields": [
+    {
+      "field_name": "full_name",
+      "label": "Employee Name",
+      "x": 50,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "ssn_last4",
+      "label": "SSN (last 4)",
+      "x": 430,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 80
+    },
+    {
+      "field_name": "department",
+      "label": "Department",
+      "x": 50,
+      "y": 620,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "start_date",
+      "label": "Effective Date",
+      "x": 300,
+      "y": 620,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "bank_info.routing_number",
+      "label": "Bank Routing Number (ABA)",
+      "x": 50,
+      "y": 540,
+      "font_size": 12,
+      "font": "Courier",
+      "max_width": 150
+    },
+    {
+      "field_name": "bank_info.account_number",
+      "label": "Account Number",
+      "x": 250,
+      "y": 540,
+      "font_size": 12,
+      "font": "Courier",
+      "max_width": 200
+    },
+    {
+      "field_name": "bank_info.account_type",
+      "label": "Account Type (Checking / Savings)",
+      "x": 480,
+      "y": 540,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 90
+    },
+    {
+      "field_name": "email",
+      "label": "Employee Email",
+      "x": 50,
+      "y": 480,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 250
+    },
+    {
+      "field_name": "employer_name",
+      "label": "Company Name",
+      "x": 50,
+      "y": 380,
+      "font_size": 11,
+      "font": "Helvetica-Bold",
+      "max_width": 250
+    }
+  ]
+}

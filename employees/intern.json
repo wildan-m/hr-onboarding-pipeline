@@ -1,0 +1,26 @@
+{
+  "first_name": "Priya",
+  "last_name": "Sharma",
+  "middle_initial": "K",
+  "ssn_last4": "3301",
+  "date_of_birth": "2003-07-08",
+  "email": "priya.sharma@university.edu",
+  "phone": "6505551742",
+  "address": {
+    "street": "1200 University Ave, Room 214",
+    "city": "Palo Alto",
+    "state": "CA",
+    "zip_code": "94301"
+  },
+  "employment_type": "intern",
+  "department": "Data Science",
+  "job_title": "Data Science Intern",
+  "start_date": "2026-06-02",
+  "salary": 35.00,
+  "manager_name": "Rachel Kim",
+  "emergency_contact": {
+    "name": "Vikram Sharma",
+    "relationship": "Father",
+    "phone": "6505558890"
+  }
+}

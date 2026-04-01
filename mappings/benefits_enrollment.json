@@ -1,0 +1,106 @@
+{
+  "document_type": "benefits_enrollment",
+  "display_name": "Benefits Enrollment Form",
+  "page_size": [612, 792],
+  "fields": [
+    {
+      "field_name": "full_name",
+      "label": "Employee Name",
+      "x": 50,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 300
+    },
+    {
+      "field_name": "ssn_last4",
+      "label": "SSN (last 4)",
+      "x": 430,
+      "y": 660,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 80
+    },
+    {
+      "field_name": "date_of_birth",
+      "label": "Date of Birth",
+      "x": 430,
+      "y": 620,
+      "font_size": 11,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "address.full",
+      "label": "Home Address",
+      "x": 50,
+      "y": 620,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 350
+    },
+    {
+      "field_name": "department",
+      "label": "Department",
+      "x": 50,
+      "y": 580,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "start_date",
+      "label": "Benefits Effective Date",
+      "x": 300,
+      "y": 580,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "email",
+      "label": "Email",
+      "x": 50,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 250
+    },
+    {
+      "field_name": "phone",
+      "label": "Phone",
+      "x": 350,
+      "y": 540,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 150
+    },
+    {
+      "field_name": "emergency_contact.name",
+      "label": "Emergency Contact Name",
+      "x": 50,
+      "y": 460,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 200
+    },
+    {
+      "field_name": "emergency_contact.relationship",
+      "label": "Relationship",
+      "x": 280,
+      "y": 460,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 120
+    },
+    {
+      "field_name": "emergency_contact.phone",
+      "label": "Emergency Contact Phone",
+      "x": 430,
+      "y": 460,
+      "font_size": 10,
+      "font": "Helvetica",
+      "max_width": 130
+    }
+  ]
+}
